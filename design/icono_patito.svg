@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+<g id="bg">
+  <rect width="108" height="108" fill="#0E7A6E"/>
+</g>
+<g id="fg">
+<g transform="translate(54 54) scale(0.91) translate(-58 -49.2)">
+  <!-- Diadema, mitad lejana: arco en perspectiva que se esconde detrás de la cabeza -->
+  <path d="M66 12 A12 28 0 0 1 78 40" fill="none" stroke="#1F2D3D" stroke-linecap="round" stroke-width="4.8"/>
+  <!-- Cola y cuerpo -->
+  <path d="M21 52 C30 52 37 59 41 66 L41 76 C32 74 23 66 21 52 Z" fill="#FFCA28"/>
+  <ellipse cx="55" cy="72" rx="31" ry="17" fill="#FFCA28"/>
+  <!-- Ala -->
+  <ellipse cx="49" cy="70" rx="13.5" ry="7.5" transform="rotate(-14 49 70)" fill="#F5A800"/>
+  <!-- Pico (detrás de la cabeza para que nazca limpio) -->
+  <path d="M78 36.5 C89 33.5 96 37.5 94 43 C92 48.5 85 48 78 46 Z" fill="#FF8F00"/>
+  <!-- Cabeza -->
+  <circle cx="65" cy="40" r="18" fill="#FFCA28"/>
+  <!-- Ojo -->
+  <circle cx="72" cy="35" r="2.9" fill="#1F2D3D"/>
+  <circle cx="73" cy="34" r=".95" fill="#fff"/>
+  <!-- Brillos de goma -->
+  <ellipse cx="57" cy="29.5" rx="6" ry="2.5" transform="rotate(-32 57 29.5)" fill="#fff" opacity=".5"/>
+  <ellipse cx="44" cy="64" rx="8" ry="2.5" transform="rotate(-14 44 64)" fill="#fff" opacity=".4"/>
+  <!-- Diadema, mitad cercana: pasa por delante de la cabeza, de la copa a la coronilla -->
+  <path d="M54 41 A12 28 0 0 1 66 12" fill="none" stroke="#1F2D3D" stroke-linecap="round" stroke-width="4.8"/>
+  <!-- Auricular -->
+  <circle cx="56" cy="43" r="9.2" fill="#1F2D3D"/>
+  <circle cx="56" cy="43" r="5.2" fill="#FF6B5E"/>
+</g>
+</g>
+</svg>
