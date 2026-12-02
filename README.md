@@ -5,6 +5,12 @@ que funcionan **sin conexión** y sin coste.
 
 **[Descargar el APK](../../releases/latest)**
 
+<p align="center">
+  <img src="docs/screenshots/1-documento.png" alt="Elegir un PDF, Word o TXT" width="240">
+  <img src="docs/screenshots/2-voces.png" alt="Documento cargado con páginas y capítulos, y selección de voz" width="240">
+  <img src="docs/screenshots/3-generar.png" alt="Velocidad de lectura, formato M4A o WAV y duración estimada antes de generar" width="240">
+</p>
+
 ## Qué hace
 
 - Lee PDF (con texto), DOCX y TXT.
