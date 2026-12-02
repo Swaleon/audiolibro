@@ -63,7 +63,7 @@ caracteres no ASCII** (por ejemplo `É`), o Gradle y el compilador de Dart falla
   pronunciación (`assets/voices/espeak-ng-data.zip`, 9 MB) van en el APK y se descomprimen al primer uso. Por eso la
   app tiene permiso de **Internet** (solo se usa para descargar voces). Los datos de
   [espeak-ng](https://github.com/espeak-ng/espeak-ng) se distribuyen bajo **GPL-3.0**; cada voz Piper tiene la
-  licencia de su ficha de modelo.
+  licencia de su ficha de modelo. Detalle en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Voces: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) en su paquete int8 de sherpa-onnx
   (`assets/voices/supertonic3`). Código bajo licencia MIT; el modelo bajo **OpenRAIL-M** (uso permitido con las
   restricciones de uso dañino de esa licencia; ver `assets/voices/supertonic3/LICENSE` y la página del modelo).
