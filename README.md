@@ -3,6 +3,8 @@
 App Android para convertir documentos **PDF, Word (.docx) y TXT** en audio con voces neuronales en español
 que funcionan **sin conexión** y sin coste.
 
+**[Descargar el APK](../../releases/latest)**
+
 ## Qué hace
 
 - Lee PDF (con texto), DOCX y TXT.
